@@ -1,0 +1,81 @@
+.nuage-page { color: #101318; background: #fff; }
+.nuage-hero { position: relative; min-height: 570px; overflow: hidden; isolation: isolate; color: #fff; background: radial-gradient(ellipse at 74% 58%, #123340 0%, #091721 36%, #03070e 76%); }
+.nuage-hero-grid { position: absolute; inset: 0; z-index: -1; opacity: .14; background-image: linear-gradient(rgba(71,155,172,.17) 1px, transparent 1px), linear-gradient(90deg, rgba(71,155,172,.17) 1px, transparent 1px); background-size: 52px 52px; mask-image: linear-gradient(to bottom, transparent 1%, black 70%); }
+.nuage-hero-glow { position: absolute; top: 10%; right: 2%; width: 48vw; height: 45vw; max-height: 520px; max-width: 520px; border-radius: 50%; background: rgba(15,124,145,.14); filter: blur(85px); pointer-events: none; }
+.nuage-hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr); align-items: center; gap: 48px; max-width: 1240px; min-height: 570px; margin: 0 auto; padding: 70px 34px 86px; }
+.nuage-hero-copy { max-width: 650px; }
+.nuage-eyebrow { margin: 0 0 19px; color: #f5a18c; font-size: 11px; font-weight: 700; letter-spacing: .19em; }
+.nuage-hero h1 { margin: 0; font-family: Manrope, sans-serif; font-size: clamp(48px, 6vw, 78px); font-weight: 600; letter-spacing: -.055em; line-height: 1.08; }
+.nuage-hero-lead { max-width: 620px; margin: 23px 0 0; color: #eef4f7; font-family: Manrope, sans-serif; font-size: clamp(19px, 2vw, 25px); font-weight: 500; line-height: 1.5; }
+.nuage-hero-description { max-width: 570px; margin: 14px 0 27px; color: #bdc9d1; font-size: 15px; line-height: 1.8; }
+.nuage-hero-art { position: relative; display: grid; min-height: 330px; place-items: center; }
+.nuage-art-core { position: relative; z-index: 1; display: grid; width: 145px; height: 145px; place-items: center; border: 1px solid rgba(112,222,230,.65); border-radius: 50%; color: #8ce7f0; background: rgba(5,24,34,.82); box-shadow: 0 0 70px rgba(27,174,192,.25), inset 0 0 35px rgba(36,168,184,.12); }
+.nuage-orbit { position: absolute; width: 290px; height: 130px; border: 1px solid rgba(104,214,224,.34); border-radius: 50%; transform: rotate(-27deg); }
+.nuage-orbit-two { width: 360px; height: 190px; transform: rotate(38deg); }
+.nuage-art-tag { position: absolute; z-index: 2; padding: 10px 13px; border: 1px solid rgba(143,222,231,.35); color: #d9f9fb; background: rgba(2,12,20,.8); font-size: 9px; font-weight: 700; letter-spacing: .11em; }
+.nuage-art-tag-one { left: 2%; bottom: 45px; }
+.nuage-art-tag-two { top: 43px; right: 3%; }
+.nuage-hero-foot { position: absolute; bottom: 22px; left: 50%; display: flex; align-items: center; gap: 12px; color: #94a9b1; font-size: 9px; letter-spacing: .22em; transform: translateX(-50%); white-space: nowrap; }
+.nuage-hero-foot span { width: 30px; height: 1px; background: #52646c; }
+.nuage-intro { display: grid; grid-template-columns: 58px minmax(0, 1fr); align-items: start; gap: 24px; max-width: 1000px; padding-top: 77px; padding-bottom: 82px; }
+.nuage-intro-mark { display: grid; width: 54px; height: 54px; place-items: center; border-radius: 14px; color: var(--orange); background: #fff0ec; }
+.nuage-intro h2, .nuage-fit-copy h2, .nuage-outcomes-copy h2 { margin: 6px 0 14px; font-family: Manrope, sans-serif; font-size: clamp(27px, 3vw, 38px); letter-spacing: -.04em; line-height: 1.2; }
+.nuage-intro p, .nuage-fit-copy > p, .nuage-outcomes-copy > p { max-width: 760px; margin: 0; color: #535b65; font-size: 15px; line-height: 1.85; }
+.nuage-support-section { background: #f5f6f7; }
+.nuage-support-section .section-wrap { padding-top: 80px; padding-bottom: 88px; }
+.nuage-support-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.nuage-support-card { min-height: 220px; padding: 25px 24px; border: 1px solid #e6e8eb; border-radius: 12px; background: #fff; transition: transform .2s, box-shadow .2s; }
+.nuage-support-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(10,15,25,.07); }
+.nuage-card-icon { display: grid; width: 47px; height: 47px; place-items: center; margin-bottom: 18px; border-radius: 12px; color: var(--orange); background: #fff0ec; }
+.nuage-support-card h3 { margin: 0 0 10px; font-family: Manrope, sans-serif; font-size: 17px; }
+.nuage-support-card p { margin: 0; color: #535b65; font-size: 13px; line-height: 1.75; }
+.nuage-outcomes { background: #fff; }
+.nuage-outcomes-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 72px; }
+.nuage-outcomes-copy .section-kicker, .nuage-fit-copy .section-kicker { display: inline-block; margin-bottom: 4px; }
+.nuage-outcome-list { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
+.nuage-outcome-list li { display: flex; align-items: flex-start; gap: 13px; padding: 15px 17px; border: 1px solid #e7e9ec; border-radius: 9px; color: #333a43; font-size: 14px; line-height: 1.6; }
+.nuage-outcome-list li > span { display: grid; flex: 0 0 27px; width: 27px; height: 27px; place-items: center; border-radius: 50%; color: var(--orange); background: #fff0ec; }
+.nuage-fit-section { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 70px; padding-top: 75px; padding-bottom: 90px; }
+.nuage-fit-visual { position: relative; display: grid; min-height: 320px; place-items: center; overflow: hidden; border-radius: 14px; color: #8ce7f0; background: radial-gradient(ellipse at center, rgba(15,119,141,.3), transparent 49%), linear-gradient(135deg, #07121d, #132631 55%, #100d0c); }
+.nuage-fit-visual::before { position: absolute; inset: 0; content: ''; opacity: .2; background-image: linear-gradient(rgba(119,190,202,.2) 1px, transparent 1px), linear-gradient(90deg, rgba(119,190,202,.2) 1px, transparent 1px); background-size: 28px 28px; transform: perspective(350px) rotateX(25deg) scale(1.4); }
+.nuage-fit-ring { position: relative; z-index: 1; display: grid; width: 144px; height: 144px; place-items: center; border: 1px solid rgba(123,225,238,.7); border-radius: 50%; background: rgba(2,18,28,.76); box-shadow: 0 0 55px rgba(45,197,218,.22); }
+.nuage-fit-chip { position: absolute; z-index: 2; right: 12%; bottom: 18%; padding: 10px 14px; border: 1px solid rgba(143,222,231,.35); color: #d9f9fb; background: rgba(2,12,20,.85); font-size: 9px; font-weight: 700; letter-spacing: .13em; line-height: 1.6; }
+.nuage-fit-copy > p { margin-bottom: 17px; }
+.nuage-fit-copy ul { display: grid; gap: 10px; margin: 0; padding: 0; color: #3d4650; font-size: 14px; line-height: 1.6; list-style: none; }
+.nuage-fit-copy li { position: relative; padding-left: 22px; }
+.nuage-fit-copy li::before { position: absolute; top: .65em; left: 1px; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); content: ''; }
+.nuage-contact { color: #fff; background: #0b121b; }
+.nuage-contact-inner { display: flex; max-width: var(--max-width); align-items: center; justify-content: space-between; gap: 32px; margin: 0 auto; padding: 64px 32px; }
+.nuage-contact .section-kicker { display: inline-block; margin-bottom: 11px; }
+.nuage-contact h2 { margin: 0; font-family: Manrope, sans-serif; font-size: clamp(28px, 3vw, 42px); letter-spacing: -.04em; }
+.nuage-contact p { margin: 12px 0 0; color: #bac3cc; line-height: 1.7; }
+.nuage-contact .button-light { flex: 0 0 auto; }
+@media (max-width: 900px) {
+  .nuage-hero-inner { grid-template-columns: 1fr .8fr; gap: 20px; }
+  .nuage-hero-art { transform: scale(.85); }
+  .nuage-outcomes-grid, .nuage-fit-section { gap: 40px; }
+  .nuage-support-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .nuage-hero { min-height: 660px; }
+  .nuage-hero-inner { grid-template-columns: 1fr; gap: 6px; min-height: 660px; padding: 58px 22px 76px; }
+  .nuage-hero h1 { font-size: clamp(43px, 12vw, 61px); }
+  .nuage-hero-lead { margin-top: 17px; font-size: 19px; }
+  .nuage-hero-description { font-size: 14px; }
+  .nuage-hero-art { position: absolute; right: -24px; bottom: 16px; width: 270px; min-height: 245px; opacity: .66; transform: scale(.75); transform-origin: bottom right; }
+  .nuage-art-tag-one { left: -20px; bottom: 32px; }
+  .nuage-art-tag-two { right: 0; top: 15px; }
+  .nuage-hero-foot { bottom: 17px; left: 22px; transform: none; font-size: 8px; }
+  .nuage-intro { grid-template-columns: 1fr; gap: 17px; padding-top: 60px; padding-bottom: 65px; }
+  .nuage-intro h2, .nuage-fit-copy h2, .nuage-outcomes-copy h2 { font-size: 28px; }
+  .nuage-intro p, .nuage-fit-copy > p, .nuage-outcomes-copy > p { font-size: 14px; }
+  .nuage-support-section .section-wrap { padding-top: 62px; padding-bottom: 68px; }
+  .nuage-support-grid { grid-template-columns: 1fr; gap: 12px; }
+  .nuage-support-card { min-height: 0; padding: 22px; }
+  .nuage-outcomes-grid, .nuage-fit-section { grid-template-columns: 1fr; gap: 27px; }
+  .nuage-outcome-list li { padding: 13px; font-size: 13px; }
+  .nuage-fit-section { padding-top: 62px; padding-bottom: 68px; }
+  .nuage-fit-visual { min-height: 260px; }
+  .nuage-contact-inner { align-items: flex-start; flex-direction: column; padding: 50px 22px; }
+  .nuage-contact p { font-size: 14px; }
+}
